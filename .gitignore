@@ -1,0 +1,19 @@
+# Godot 4
+.godot/
+*.tmp
+export_presets.cfg
+exports/
+build/
+
+# Backups e testes locais
+tools/backup-*/
+tools/backup-*.gd
+tools/backup-*.godot
+tools/__pycache__/
+tools/triposr-v4/
+tools/trellis-v5/backup-v4/
+tools/trellis-v5/raw/
+tools/trellis-v5/final/
+tools/trellis-v5/renders-*/
+shots*/
+*.log
